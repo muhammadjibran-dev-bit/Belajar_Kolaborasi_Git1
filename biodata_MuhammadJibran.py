@@ -4,7 +4,7 @@ print("=======================================")
 
 nama = "Muhammad Jibran"
 hobi = "Membaca dan Coding"
-Alamat = "Magelang, Jawa Tengah"
+alamat = "Paremono, Mungkid, Magelang"
 kota = "Magelang"
 
 print("Nama Lengkap  :", nama)
